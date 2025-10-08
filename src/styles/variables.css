@@ -1,6 +1,7 @@
 :root {
     /*primary colors*/
     --color-dark-blue: #1C6894;
+    --color-medium-blue: #B6EAFF;
     --color-light-blue: #ECFBFF;
     --color-light-yellow: #FFFAE3;
     --color-medium-yellow: #F9D596;
@@ -9,4 +10,9 @@
     --color-white: #FFFFFF;
     --color-black: #000000;
     --color-grey: #858585;
+
+    /*font sizes*/
+    --font-small-size: 12px;
+    --font-medium-size: 20px;
+    --font-large-size: 40px;
 }
