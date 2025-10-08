@@ -1,21 +1,5 @@
-
-@font-face {
-  font-family: "VCR_OSD_mono";
-  src: url(./assets/fonts/VCR_OSD_mono/VCR_OSD_mono.ttf);
-  
-}
-body {
-  padding: 0;
-  margin: 0;
-  font-family: "VCR_OSD_mono";
-  display: flex;
-  justify-self: center;
-}
-
 .container {
   width: 393px;
   height: 852px;
-  background: blue;
-
-
+  background: var(--color-light-yellow);
 }
