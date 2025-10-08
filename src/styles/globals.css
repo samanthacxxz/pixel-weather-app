@@ -4,6 +4,12 @@
     font-family: "VCR_OSD_mono";
     src: url(../assets/fonts/VCR_OSD_mono/VCR_OSD_mono.ttf);    
 }
+
+@font-face {
+    font-family: "PixelifySans-VariableFont";
+    src: url(../assets/fonts/Pixelify_Sans/PixelifySans-VariableFont_wght.ttf);
+}
+
 body {
     padding: 0;
     margin: 0;
