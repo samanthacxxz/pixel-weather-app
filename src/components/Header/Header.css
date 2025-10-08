@@ -19,6 +19,8 @@
 p {
     font-size: var(--font-large-size);
     line-height: 0.1;
+    font-family: "PixelifySans-VariableFont";
+    font-weight: 500;
 }
 
 .timed-text {
