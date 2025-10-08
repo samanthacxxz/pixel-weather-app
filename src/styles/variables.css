@@ -1,0 +1,10 @@
+:root {
+    /*primary colors*/
+    --color-dark-blue: #1C6894;
+    --color-light-blue: #ECFBFF;
+    --color-light-yellow: #FFFAE3;
+    --color-medium-yellow: #F9D596;
+
+    /*neutral colors*/
+    --color-white: #FFFFFF;
+}
