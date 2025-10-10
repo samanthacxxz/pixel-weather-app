@@ -1,0 +1,26 @@
+.form {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+
+    padding-top: var(--gap-large);
+    padding-bottom: var(--gap-large);
+}
+
+.searchBar {
+    width: 223px;
+    height: 38px;
+    background: var(--color-medium-blue);
+
+    border-radius: var(--radius-large);
+    border: none; 
+}
+
+.btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: var(--color-medium-blue);
+}

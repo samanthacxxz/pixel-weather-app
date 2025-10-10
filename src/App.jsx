@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import './styles/variables.css'
 import './styles/globals.css'
 import Header from './components/Header/Header'
+import Button from './components/Button/Button'
+import BottomNavBar from './components/BottomNavBar/BottomNavBar'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,6 +13,8 @@ function App() {
     <>
       <div className='container'>
         <Header />
+        <Button />
+        <BottomNavBar />
       </div>  
     </>
   )

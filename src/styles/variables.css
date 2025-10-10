@@ -15,4 +15,14 @@
     --font-small-size: 12px;
     --font-medium-size: 20px;
     --font-large-size: 40px;
+
+    /*gap sizes*/
+    --gap-small: 16px;
+    --gap-medium: ;
+    --gap-large: 32px; 
+
+    /*radius - curved edges*/
+    --radius-small: ;
+    --radius-medium: 25px;
+    --radius-large: 30px;
 }
