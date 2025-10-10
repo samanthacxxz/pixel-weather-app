@@ -1,0 +1,11 @@
+.navbar {
+    width: 393px;
+    height: 80px;
+    background-color: var(--color-dark-blue);
+
+    border-top-left-radius: var(--radius-medium);
+    border-top-right-radius: var(--radius-medium);
+
+    position: fixed;
+    bottom: 0; 
+}
